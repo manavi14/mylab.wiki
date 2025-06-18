@@ -1,0 +1,1 @@
+this is a simple to-do list project using html and css andf javascript 
